@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order Now | Expert Freelancers</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background: linear-gradient(135deg,#f8f9fa,#e0e0e0);
+      color:#061014;
+    }
+    a{text-decoration:none;color:inherit;}
+
+    /* Navbar */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:16px 28px;
+      background:#0b0b0f;
+      color:#fff;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    .brand{display:flex;align-items:center;gap:12px;}
+    .brand img{width:50px;height:50px;border-radius:8px;}
+    .brand h1{font-size:20px;color:#fff;margin:0;}
+    nav ul{display:flex;list-style:none;gap:16px;margin:0;padding:0;}
+    nav li a{color:#fff;font-weight:600;padding:8px 12px;border-radius:6px;}
+    nav li a.cta{background:#ffb703;color:#061014;}
+
+    /* Mobile Navbar Toggle */
+    .menu-toggle{
+      display:none;
+      flex-direction:column;
+      cursor:pointer;
+      gap:4px;
+    }
+    .menu-toggle div{
+      width:25px;
+      height:3px;
+      background:#fff;
+    }
+
+    @media(max-width:768px){
+      nav ul{
+        flex-direction:column;
+        background:#0b0b0f;
+        position:absolute;
+        top:70px;
+        right:0;
+        width:200px;
+        padding:16px;
+        display:none;
+      }
+      nav ul.show{display:flex;}
+      .menu-toggle{display:flex;}
+    }
+
+    /* Hero */
+    .hero{
+      text-align:center;
+      padding:60px 20px;
+      background: linear-gradient(135deg,#061014,#0b0b0f);
+      color:#fff;
+    }
+    .hero h1{font-size:36px;margin-bottom:12px;color:#ffb703;}
+    .hero p{max-width:700px;margin:0 auto;font-size:16px;color:#ccc;}
+
+    /* Order Cards Horizontal */
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:20px;
+      overflow-x:hidden;
+    }
+    .order-tabs{
+      display:flex;
+      gap:24px;
+      margin-top:40px;
+      overflow-x:auto;
+      padding-bottom:16px;
+      scroll-behavior:smooth;
+    }
+    .order-card{
+      min-width:300px;
+      flex-shrink:0;
+      background: linear-gradient(145deg,#ffffff,#f1f1f1);
+      border-radius:16px;
+      padding:24px;
+      text-align:center;
+      box-shadow: 8px 8px 20px rgba(0,0,0,0.1), -8px -8px 20px rgba(255,255,255,0.7);
+      transition: transform 0.3s;
+    }
+    .order-card:hover{transform: translateY(-8px) scale(1.05);}
+    .order-card h3{margin-bottom:12px;font-size:18px;color:#061014;}
+    .order-card p{font-size:14px;color:#333;line-height:1.5;margin-bottom:16px;}
+
+    /* WhatsApp button gradient */
+    .btn.whatsapp{
+      display:inline-block;
+      padding:12px 20px;
+      border-radius:8px;
+      background: linear-gradient(90deg, #25D366, #128C7E);
+      color:#fff;
+      font-weight:700;
+      transition: transform 0.2s;
+    }
+
+    /* Fiverr button gradient */
+    .btn.fiverr{
+      display:inline-block;
+      padding:12px 20px;
+      border-radius:8px;
+      background: linear-gradient(90deg,#1DBF73,#13A455);
+      color:#fff;
+      font-weight:700;
+      transition: transform 0.2s;
+    }
+    .order-card a.btn:hover{transform: scale(1.05);}
+
+    /* Footer */
+    footer{
+      padding:24px 0;
+      text-align:center;
+      font-size:14px;
+      background:#0b0b0f;
+      color:#94a3b8;
+    }
+    footer a{color:#ffb703;margin:0 8px;}
+    footer a:hover{text-decoration:underline;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="brand">
+      <img src="images/5.png" alt="Logo">
+      <h1>Expert Freelancers</h1>
+    </div>
+    <div class="menu-toggle" id="menuToggle">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy policy.html">Privacy Policy</a></li>
+       
+       
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Place Your Order</h1>
+    <p>Choose your preferred platform below to securely start your project with Expert Freelancers.</p>
+  </section>
+
+  <!-- Order Tabs -->
+  <main class="container">
+    <div class="order-tabs">
+      <div class="order-card">
+        <h3><i class="fa-brands fa-whatsapp"></i> WhatsApp</h3>
+        <p>Click below to message us directly on WhatsApp and discuss your project instantly.</p>
+	<p>Our Wattsapp Number:+923704597429</p>
+        <a href="https://api.whatsapp.com/send?phone=923704597429&text=Hello,%20I%20want%20to%20place%20an%20order" target="_blank"  rel="noopener noreferrer" class="btn whatsapp">Order via WhatsApp</a>
+      </div>
+      <div class="order-card">
+        <h3><i class="fa-brands fa-fiverr"></i> Fiverr</h3>
+        <p>Place your order safely through Fiverr. Your payment and project details are secured on Fiverr.</p>
+        <a href="http://www.fiverr.com/s/rEkq68r" target="_blank" class="btn fiverr">Order via Fiverr</a>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Expert Freelancers. All rights reserved. | 
+    <a href="contact.html">Contact</a> | 
+    <a href="privacy.html">Privacy Policy</a>
+  </footer>
+
+  <script>
+    // Navbar toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('show');
+    });
+  </script>
+</body>
+</html>
+
+
+
+
+
+

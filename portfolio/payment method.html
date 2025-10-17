@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment Methods | Expert Freelancers</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background: linear-gradient(135deg,#f8f9fa,#e0e0e0);
+      color:#061014;
+    }
+    a{text-decoration:none;color:inherit;}
+
+    /* Navbar */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:16px 28px;
+      background:#0b0b0f;
+      color:#fff;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    .brand{display:flex;align-items:center;gap:12px;}
+    .brand img{width:50px;height:50px;border-radius:8px;}
+    .brand h1{font-size:20px;color:#fff;margin:0;}
+    nav ul{display:flex;list-style:none;gap:16px;margin:0;padding:0;}
+    nav li a{color:#fff;font-weight:600;padding:8px 12px;border-radius:6px;}
+    nav li a.cta{background:#ffb703;color:#061014;}
+    @media(max-width:768px){
+      nav ul{flex-direction:column;background:#0b0b0f;position:absolute;top:70px;right:0;width:200px;padding:16px;display:none;}
+      nav ul.show{display:flex;}
+    }
+
+    /* Hero */
+    .hero{
+      text-align:center;
+      padding:60px 20px;
+      background: linear-gradient(135deg,#061014,#0b0b0f);
+      color:#fff;
+    }
+    .hero h1{font-size:36px;margin-bottom:12px;color:#ffb703;}
+    .hero p{max-width:700px;margin:0 auto;font-size:16px;color:#ccc;}
+
+    /* Payment Cards */
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:20px;
+    }
+    .payment-cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:24px;
+      margin-top:40px;
+    }
+    .payment-card{
+      background: linear-gradient(145deg,#ffffff,#f1f1f1);
+      border-radius:16px;
+      padding:24px;
+      text-align:left;
+      box-shadow: 8px 8px 20px rgba(0,0,0,0.1), -8px -8px 20px rgba(255,255,255,0.7);
+      transition: transform 0.3s;
+    }
+    .payment-card:hover{transform: translateY(-8px) scale(1.03);}
+    .payment-card h3{margin-bottom:10px;font-size:18px;color:#061014;}
+    .payment-card p{font-size:14px;color:#333;line-height:1.5;}
+    .payment-card i{color:#ffb703;margin-right:8px;}
+
+    /* Footer */
+    footer{
+      padding:24px 0;
+      text-align:center;
+      font-size:14px;
+      background:#0b0b0f;
+      color:#94a3b8;
+    }
+    footer a{color:#ffb703;margin:0 8px;}
+    footer a:hover{text-decoration:underline;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="brand">
+      <img src="images/5.png" alt="Logo">
+      <h1>Expert Freelancers</h1>
+    </div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+       
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy policy.html">Privacy Policy</a></li>
+        <li><a href="payment method.html" class="cta">Payment Methods</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Payment Methods</h1>
+    <p>Choose a secure method to pay for your orders with Expert Freelancers. We support multiple platforms for your convenience.</p>
+  </section>
+
+  <!-- Payment Cards -->
+  <main class="container">
+    <div class="payment-cards">
+      <div class="payment-card">
+        <h3><i class="fa-brands fa-fiverr"></i> Fiverr</h3>
+        <p>Pay directly via Fiverr to place an order. Safe, fast and tracked within your Fiverr account. Ensure the service is secured by Fiverr before making payment.</p>
+      </div>
+      <div class="payment-card">
+        <h3><i class="fa-solid fa-building-columns"></i> Bank Transfer</h3>
+        <p>Transfer the payment directly to our bank account. Make sure to confirm the transaction with us before the work begins. Bank details provided upon request.</p>
+      </div>
+      <div class="payment-card">
+        <h3><i class="fa-brands fa-paypal"></i> Payoneer</h3>
+        <p>Send payment securely using Payoneer. Add our Payoneer account details, confirm the transaction, and your order will start immediately after payment is verified.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Expert Freelancers. All rights reserved. | 
+    <a href="contact.html">Contact</a> | 
+    <a href="privacy policy.html">Privacy Policy</a>
+  </footer>
+
+</body>
+</html>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               

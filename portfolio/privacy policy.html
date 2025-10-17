@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy | Expert Freelancers</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background: linear-gradient(135deg,#f8f9fa,#e0e0e0);
+      color:#061014;
+    }
+    a{text-decoration:none;color:inherit;}
+
+    /* Navbar */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:16px 28px;
+      background:#0b0b0f;
+      color:#fff;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    .brand{display:flex;align-items:center;gap:12px;}
+    .brand img{width:50px;height:50px;border-radius:8px;}
+    .brand h1{font-size:20px;color:#fff;margin:0;}
+    nav ul{display:flex;list-style:none;gap:16px;margin:0;padding:0;}
+    nav li a{color:#fff;font-weight:600;padding:8px 12px;border-radius:6px;}
+    nav li a.cta{background:#ffb703;color:#061014;}
+    @media(max-width:768px){
+      nav ul{flex-direction:column;background:#0b0b0f;position:absolute;top:70px;right:0;width:200px;padding:16px;display:none;}
+      nav ul.show{display:flex;}
+    }
+
+    /* Hero */
+    .hero{
+      text-align:center;
+      padding:60px 20px;
+      background: linear-gradient(135deg,#061014,#0b0b0f);
+      color:#fff;
+    }
+    .hero h1{font-size:36px;margin-bottom:12px;color:#ffb703;}
+    .hero p{max-width:700px;margin:0 auto;font-size:16px;color:#ccc;}
+
+    /* Policy Cards */
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:20px;
+    }
+    .policy-cards{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:24px;
+      margin-top:40px;
+    }
+    .policy-card{
+      background: linear-gradient(145deg,#ffffff,#f1f1f1);
+      border-radius:16px;
+      padding:24px;
+      text-align:left;
+      box-shadow: 8px 8px 20px rgba(0,0,0,0.1), -8px -8px 20px rgba(255,255,255,0.7);
+      transition: transform 0.3s;
+    }
+    .policy-card:hover{transform: translateY(-8px) scale(1.03);}
+    .policy-card h3{margin-bottom:10px;font-size:18px;color:#061014;}
+    .policy-card p{font-size:14px;color:#333;line-height:1.5;}
+
+    /* Footer */
+    footer{
+      padding:24px 0;
+      text-align:center;
+      font-size:14px;
+      background:#0b0b0f;
+      color:#94a3b8;
+    }
+    footer a{color:#ffb703;margin:0 8px;}
+    footer a:hover{text-decoration:underline;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="brand">
+      <img src="images/5.png" alt="Logo">
+      <h1>Expert Freelancers</h1>
+    </div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+       
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html" class="cta">Privacy Policy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Privacy Policy</h1>
+    <p>Learn about how Expert Freelancers handles your data, our rules, payment policies, and other important guidelines.</p>
+  </section>
+
+  <!-- Policy Cards -->
+  <main class="container">
+    <div class="policy-cards">
+      <div class="policy-card">
+        <h3>Payment Policy</h3>
+        <p>All orders must be paid in advance before any work begins. We accept secure payments via Fiverr, LinkedIn, or WhatsApp. No work will start without confirmation of payment.</p>
+      </div>
+      <div class="policy-card">
+        <h3>Data Privacy</h3>
+        <p>Your personal information, messages, and project details are kept strictly confidential. We never share your data with third parties without your consent.</p>
+      </div>
+      <div class="policy-card">
+        <h3>Service Guarantee</h3>
+        <p>We ensure professional quality for every project. Any dissatisfaction can be discussed and resolved before final delivery.</p>
+      </div>
+      <div class="policy-card">
+        <h3>Communication Rules</h3>
+        <p>Please use only our official channels (WhatsApp, Fiverr, LinkedIn, Instagram) to communicate. Avoid third-party contacts for your security.</p>
+      </div>
+      <div class="policy-card">
+        <h3>Refund Policy</h3>
+        <p>Refunds are only available if the service cannot be delivered as promised. Partial refunds may apply depending on work progress.</p>
+      </div>
+      <div class="policy-card">
+        <h3>Cookies & Tracking</h3>
+        <p>We may use cookies to enhance your browsing experience on our site. No sensitive personal info is stored through cookies.</p>
+      </div>
+      <div class="policy-card">
+        <h3>Disclaimer</h3>
+        <p>By using our services, you agree to follow our rules, pay for services upfront, and understand that Expert Freelancers is not responsible for delays caused by client-side issues.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Expert Freelancers. All rights reserved. | 
+    <a href="payment method.html">Payment Methods</a> | 
+    <a href="contact.html">Contact</a>
+  </footer>
+
+</body>
+</html>

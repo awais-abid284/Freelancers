@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact | Expert Freelancers</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* General */
+    body{
+      margin:0;
+      font-family:'Inter',sans-serif;
+      background: linear-gradient(135deg,#f8f9fa,#e0e0e0);
+      color:#061014;
+    }
+    a{text-decoration:none;color:inherit;}
+
+    /* Navbar */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      padding:16px 28px;
+      background:#0b0b0f;
+      color:#fff;
+      position:sticky;
+      top:0;
+      z-index:1000;
+    }
+    .brand{display:flex;align-items:center;gap:12px;}
+    .brand img{width:50px;height:50px;border-radius:8px;}
+    .brand h1{font-size:20px;color:#fff;margin:0;}
+    nav ul{display:flex;list-style:none;gap:16px;margin:0;padding:0;}
+    nav li a{color:#fff;font-weight:600;padding:8px 12px;border-radius:6px;}
+    nav li a.cta{background:#ffb703;color:#061014;}
+    @media(max-width:768px){
+      nav ul{flex-direction:column;background:#0b0b0f;position:absolute;top:70px;right:0;width:200px;padding:16px;display:none;}
+      nav ul.show{display:flex;}
+    }
+
+    /* Hero */
+    .hero{
+      text-align:center;
+      padding:60px 20px;
+      background: linear-gradient(135deg,#061014,#0b0b0f);
+      color:#fff;
+    }
+    .hero h1{font-size:36px;margin-bottom:12px;color:#ffb703;}
+    .hero p{max-width:700px;margin:0 auto;font-size:16px;color:#ccc;}
+
+    /* Contact Methods */
+    .container{
+      max-width:1100px;
+      margin:0 auto;
+      padding:20px;
+    }
+    .contact-methods{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+      gap:24px;
+      margin-top:40px;
+    }
+    .method-card{
+      background: linear-gradient(145deg,#ffffff,#f1f1f1);
+      border-radius:16px;
+      padding:24px;
+      text-align:center;
+      box-shadow: 8px 8px 20px rgba(0,0,0,0.1), -8px -8px 20px rgba(255,255,255,0.7);
+      transition: transform 0.3s;
+    }
+    .method-card:hover{transform: translateY(-8px) scale(1.05);}
+    .method-card i{
+      font-size:48px;
+      color:#ffb703;
+      margin-bottom:12px;
+      text-shadow:2px 2px 8px rgba(0,0,0,0.2);
+    }
+    .method-card h3{margin:10px 0 6px;font-size:18px;color:#061014;}
+    .method-card p{font-size:14px;color:#333;}
+    .method-card a{color:#ffb703;}
+
+    /* Footer */
+    footer{
+      padding:24px 0;
+      text-align:center;
+      font-size:14px;
+      background:#0b0b0f;
+      color:#94a3b8;
+    }
+    footer a{color:#ffb703;margin:0 8px;}
+    footer a:hover{text-decoration:underline;}
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="brand">
+      <img src="images/5.png" alt="Logo">
+      <h1>Expert Freelancers</h1>
+    </div>
+    <nav>
+      <ul id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy policy.html" class="cta">Privacy Policy</a></li>
+        <li><a href="contact.html" class="cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Contact Us</h1>
+    <p>Get in touch with Expert Freelancers for secure, professional, and fast services. Reach out via any of the methods below.</p>
+  </section>
+
+  <!-- Contact Methods -->
+  <main class="container">
+    <div class="contact-methods">
+      <div class="method-card">
+        <i class="fab fa-whatsapp"></i>
+        <h3>WhatsApp</h3>
+        <p>Message us directly on WhatsApp for instant support and orders.<br>+923704597429</p>
+      </div>
+      <div class="method-card">
+        <i class="fab fa-fiverr"></i>
+        <h3>Fiverr</h3>
+        <p>Hire us and place secure orders via Fiverr.<br><a href="http://www.fiverr.com/s/rEkq68r" target="_blank">Visit Fiverr</a></p>
+      </div>
+      <div class="method-card">
+        <i class="fas fa-envelope"></i>
+        <h3>Email</h3>
+        <p>Send us your inquiries via Gmail.<br>awaisabid534@gmail.com</p>
+      </div>
+      <div class="method-card">
+        <i class="fab fa-facebook"></i>
+        <h3>Facebook</h3>
+        <p>Connect and message us on Facebook.<br><a href="https://www.facebook.com" target="_blank">Facebook Page</a></p>
+      </div>
+      <div class="method-card">
+        <i class="fab fa-linkedin"></i>
+        <h3>LinkedIn</h3>
+        <p>Professional networking and messages via LinkedIn.<br><a href="https://www.linkedin.com/in/awais-abid-6832aa289" target="_blank">LinkedIn Profile</a></p>
+      </div>
+      <div class="method-card">
+        <i class="fab fa-instagram"></i>
+        <h3>Instagram</h3>
+        <p>Follow our work and DM us on Instagram.<br><a href="https://www.instagram.com/alltimetopseller" target="_blank">Instagram Profile</a></p>
+      </div>
+      <div class="method-card">
+        <i class="fab fa-twitter"></i>
+        <h3>Twitter</h3>
+        <p>Reach out on Twitter for updates and queries.<br><a href="https://twitter.com" target="_blank">Twitter Profile</a></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    © 2025 Expert Freelancers. All rights reserved. | 
+    <a href="privacy policy.html">Privacy Policy</a> | 
+    <a href="payment method.html">Payment Methods</a>
+  </footer>
+
+</body>
+</html>
